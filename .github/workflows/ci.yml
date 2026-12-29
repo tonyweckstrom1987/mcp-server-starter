@@ -40,7 +40,7 @@ jobs:
 
       - name: Tarkista MCP-palvelin (mcp-doctor)
         if: matrix.node-version == 24
-        uses: tonyweckstrom1987/mcp-doctor@c1b820120c25bb198a6595cf29373a85ecf2b075
+        uses: tonyweckstrom1987/mcp-doctor@9b336f7c3b0b782ed083f3cc953ac325ef015546
         with:
           command: node dist/index.js
           smoke: smoke.json
